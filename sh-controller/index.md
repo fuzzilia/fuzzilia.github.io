@@ -21,12 +21,22 @@
 ### v2
 
 - [説明書](./v2/manual/)
-- [ファームウェアソースコード](https://github.com/fuzzilia/sh-controller-rs)
-- [ファームウェアダウンロード](https://github.com/fuzzilia/sh-controller-rs/releases/tag/rp2040-v1.0.0)
-- [これまでのファームウェアソースコード](https://github.com/fuzzilia/sh-controller-xiao-rp2040)
+- [ファームウェアソースコード](https://github.com/fuzzilia/sh-controller-xiao-rp2040)
 
 ### v2 Bluetooth 化後
 
 - [説明書](./v2/manual/bluetooth.md)
+- [ファームウェアソースコード](https://github.com/fuzzilia/sh-controller-xiao)
+- [ファームウェアダウンロード](https://github.com/fuzzilia/sh-controller-xiao/releases)
+
+### v2.1
+
+- [説明書](./v2.1/manual/)
+- [ファームウェアソースコード](https://github.com/fuzzilia/sh-controller-rs)
+- [ファームウェアダウンロード](https://github.com/fuzzilia/sh-controller-rs/releases/tag/rp2040-v1.0.0)
+
+### v2.1 Bluetooth 化後
+
+- [説明書](./v2.1/manual/bluetooth.md)
 - [ファームウェアソースコード](https://github.com/fuzzilia/sh-controller-xiao)
 - [ファームウェアダウンロード](https://github.com/fuzzilia/sh-controller-xiao/releases)
