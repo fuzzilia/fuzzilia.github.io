@@ -11,5 +11,5 @@
 - [設定ツール](https://fuzzilia.github.io/sh-config/)
 - [ファームウェアソースコード (USB 接続版)](https://github.com/fuzzilia/sh-controller-rs)
 - [ファームウェアダウンロード (USB 接続版)](https://github.com/fuzzilia/sh-controller-rs/releases/tag/rp2040-v1.0.0)
-- [ファームウェアソースコード (Bluetooth 版)](https://github.com/fuzzilia/sh-controller-xiao)
-- [ファームウェアダウンロード (Bluetooth 版)](https://github.com/fuzzilia/sh-controller-xiao/releases)
+- [ファームウェアソースコード (Bluetooth 版)](https://github.com/fuzzilia/sh-controller-rs)
+- [ファームウェアダウンロード (Bluetooth 版)](https://github.com/fuzzilia/sh-controller-rs/releases/tag/nrf-v0.1.0)

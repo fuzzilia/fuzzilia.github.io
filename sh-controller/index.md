@@ -34,5 +34,5 @@
 ### v2.1 Bluetooth 化後
 
 - [説明書](./v2.1/manual/bluetooth.md)
-- [ファームウェアソースコード](https://github.com/fuzzilia/sh-controller-xiao)
-- [ファームウェアダウンロード](https://github.com/fuzzilia/sh-controller-xiao/releases)
+- [ファームウェアソースコード](https://github.com/fuzzilia/sh-controller-rs)
+- [ファームウェアダウンロード](https://github.com/fuzzilia/sh-controller-rs/releases/tag/nrf-v0.1.0)
