@@ -35,7 +35,7 @@
 
 - [説明書](./v2.1/manual/bluetooth.md)
 - [ファームウェアソースコード](https://github.com/fuzzilia/sh-controller-rs)
-- [ファームウェアダウンロード](https://github.com/fuzzilia/sh-controller-rs/releases/tag/nrf-v0.1.0)
+- [ファームウェアダウンロード](https://github.com/fuzzilia/sh-controller-rs/releases/tag/nrf-v0.1.1)
 
-※ このファームウェア (Bluetooth 版 0.1.0) は、説明書を作成した後に追加したものです。説明書に記載している[以前のファームウェア](https://github.com/fuzzilia/sh-controller-xiao/releases)とは、ダウンロード先とファイル名が異なります。書き込みの手順は同じです。
+※ このファームウェア (Bluetooth 版 0.1.1) は、説明書を作成した後に追加したものです。説明書に記載している[以前のファームウェア](https://github.com/fuzzilia/sh-controller-xiao/releases)とは、ダウンロード先とファイル名が異なります。書き込みの手順は同じです。
 以前のファームウェアから書き換えた場合、設定とペアリングは引き継がれないため、やり直してください。
