@@ -4,6 +4,10 @@
 
 連絡先等は[サークルのホームページ](https://fuzzilia.github.io/)を参照してください。
 
+## お知らせ
+
+- [SH-Controller v2.1 (C109 頒布分) のファームウェア変更について](./v2/firmware)
+
 ## リンク集
 
 ### v1
@@ -17,7 +21,9 @@
 ### v2
 
 - [説明書](./v2/manual/)
-- [ファームウェアソースコード](https://github.com/fuzzilia/sh-controller-xiao-rp2040)
+- [ファームウェアソースコード](https://github.com/fuzzilia/sh-controller-rs)
+- [ファームウェアダウンロード](https://github.com/fuzzilia/sh-controller-rs/releases/tag/rp2040-v1.0.0)
+- [これまでのファームウェアソースコード](https://github.com/fuzzilia/sh-controller-xiao-rp2040)
 
 ### v2 Bluetooth 化後
 
