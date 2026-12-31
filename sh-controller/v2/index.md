@@ -12,4 +12,5 @@
 
 - [説明書](./manual/)
 - [設定ツール](https://fuzzilia.github.io/sh-config/)
+- [回路図](https://github.com/fuzzilia/sh-circuit-nrf52-v2)
 - [ファームウェアソースコード](https://github.com/fuzzilia/sh-controller-xiao)
